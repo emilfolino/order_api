@@ -50,6 +50,9 @@
                     <a href="#payments">Stripe Payments</a>
                 </li>
                 <li>
+                    <a href="#chat">Chat</a>
+                </li>
+                <li>
                     <a href="#examples">Code examples</a>
                 </li>
             </ol>
@@ -1117,6 +1120,65 @@ if (sessionId) {
     }
 }</pre>
 
+        </section>
+
+        <section id="chat">
+            <h1>Chat</h1>
+            <h3 id="chat_completions"><a href="#chat_completions">Chat Completions</a></h3>
+            <pre class="lager">POST /v2/chat/completions</pre>
+            <p>Sends a conversation to a language model and returns the next answer. The answer has the same shape as OpenAI's chat completions, so <code>choices[0].message.content</code> is the text.</p>
+            <p>Required parameters:</p>
+            <pre class="lager">messages
+api_key</pre>
+            <p><code>messages</code> is an array of objects with <code>role</code> (<code>system</code>, <code>user</code> or <code>assistant</code>) and <code>content</code> (a string). Send the whole conversation every time, the model does not remember earlier requests. Other fields in the body (model, stream, max tokens and so on) are ignored.</p>
+
+            <p><strong>Example:</strong></p>
+            <pre>
+                <code class="javascript">const messages = [
+  { role: "system", content: "Du är kundtjänst i en skivbutik. Svara kort på svenska." },
+  { role: "user", content: "Hur lång är leveranstiden?" },
+]
+
+const response = await fetch("https://lager.emilfolino.se/v2/chat/completions", {
+  body: JSON.stringify({ api_key: "YOUR_API_KEY", messages: messages }),
+  headers: {
+    'content-type': 'application/json'
+  },
+  method: "POST",
+})
+
+if (!response.ok) {
+  // see the errors below
+}
+
+const result = await response.json()
+const answer = result.choices[0].message.content</code></pre>
+
+            <p><strong>Response:</strong></p>
+            <pre class="lager">{
+    "choices": [
+        {
+            "index": 0,
+            "finish_reason": "stop",
+            "message": { "role": "assistant", "content": "Leveranstiden är..." }
+        }
+    ],
+    "usage": { "prompt_tokens": 53, "completion_tokens": 205, "total_tokens": 258 }
+}</pre>
+            <p>A <code>finish_reason</code> of <code>length</code> means the answer was cut off because it hit the maximum answer length (400 tokens).</p>
+
+            <p><strong>Limits:</strong> at most 30 messages, 4&nbsp;000 characters per message and 8&nbsp;000 characters in total. Each API key can make 8 requests per minute and 50 requests or 60&nbsp;000 tokens per day. There is also a daily limit for everyone together.</p>
+
+            <p><strong>Errors:</strong> errors use the same JSON format as the rest of the API.</p>
+            <ul>
+                <li><code>400</code> invalid <code>messages</code>, too long input, or the message was blocked by the content filter.</li>
+                <li><code>401</code> missing or invalid <code>api_key</code>.</li>
+                <li><code>429</code> too many requests per minute, a daily limit reached, or the chat service is busy.</li>
+                <li><code>502</code> / <code>504</code> the chat service failed or took too long to answer.</li>
+                <li><code>503</code> the chat is temporarily disabled.</li>
+            </ul>
+
+            <p><strong>Privacy:</strong> conversations are sent to Azure OpenAI (EU data zone) to get an answer. They are not stored by this API, only the number of requests and tokens per API key and day. Do not send personal data.</p>
         </section>
 
         <section id="examples">
