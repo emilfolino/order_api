@@ -1,2 +1,6 @@
 node_modules
 npm-debug.log
+.env
+.git
+v2/db/*.sqlite
+v1/db/*.sqlite

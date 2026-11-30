@@ -105,6 +105,19 @@ describe('chat', () => {
             azureCalls.length.should.equal(0);
         });
 
+        it('should get 400 JSON without a stack trace on malformed JSON', async () => {
+            const res = await chai.request(server)
+                .post("/v2/chat/completions")
+                .set("content-type", "application/json")
+                .send("{bad");
+
+            res.should.have.status(400);
+            res.should.be.json;
+            res.body.errors.status.should.equal(400);
+            res.text.should.not.contain("node_modules");
+            res.text.should.not.contain(" at ");
+        });
+
         it('should get 400 without messages', async () => {
             const res = await post({ api_key: apiKey });
 
