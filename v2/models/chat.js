@@ -5,7 +5,7 @@ const ALLOWED_ROLES = ["system", "user", "assistant"];
 const MAX_MESSAGES = 30;
 const MAX_MESSAGE_CHARS = 4000;
 const MAX_TOTAL_CHARS = 8000;
-const MAX_COMPLETION_TOKENS = 400;
+const MAX_COMPLETION_TOKENS = 600;
 const TIMEOUT_MS = 20000;
 
 // Limits can be changed in .env without a deploy, read on every call.
@@ -158,6 +158,9 @@ const chat = {
             body: JSON.stringify({
                 messages: messages.map((m) => ({ role: m.role, content: m.content })),
                 max_completion_tokens: MAX_COMPLETION_TOKENS,
+                // Reasoning tokens count against max_completion_tokens; with any reasoning
+                // a long answer can end up empty with finish_reason "length".
+                reasoning_effort: "none",
             }),
             signal: AbortSignal.timeout(TIMEOUT_MS),
         });
