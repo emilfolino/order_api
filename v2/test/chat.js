@@ -176,8 +176,11 @@ describe('chat', () => {
 
             const sent = JSON.parse(azureCalls[0].options.body);
 
-            Object.keys(sent).sort().should.deep.equal(["max_completion_tokens", "messages"]);
-            sent.max_completion_tokens.should.equal(400);
+            Object.keys(sent).sort().should.deep.equal(
+                ["max_completion_tokens", "messages", "reasoning_effort"]
+            );
+            sent.max_completion_tokens.should.equal(600);
+            sent.reasoning_effort.should.equal("none");
         });
 
         it('should get 429 when the per-minute limit is reached', async () => {
