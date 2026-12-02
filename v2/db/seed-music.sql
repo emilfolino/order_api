@@ -1,8 +1,8 @@
-INSERT INTO apikeys (email, key) VALUES ("unknown@example.com", "fdc42b2d941e8c6f7b38d974df3music");
+INSERT INTO apikeys (email, key) VALUES ('unknown@example.com', 'fdc42b2d941e8c6f7b38d974df3music');
 
 -- POP
 
-INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ("Pink Voltage", "### **Band Name:** **Pink Voltage**
+INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ('Pink Voltage', '### **Band Name:** **Pink Voltage**
 
 ### **Tagline:** *Sugar, sparkles, and just enough sass to short-circuit your heart.*
 
@@ -19,8 +19,8 @@ Each member has a signature color and vibe:
 
 The band skyrocketed to fame after their debut single **Glitter Emergency** went viral on DollTok (a Barbie-world version of TikTok), leading to sold-out arena shows, a capsule collection with Mattel, and a Saturday morning animated series.
 
-They stand for **self-expression, friendship, fierce femininity**, and proving that **you can be plastic and still be fantastic**.", 12, "A1B4", 100, "fdc42b2d941e8c6f7b38d974df3music", "pop", "https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/pink_voltage.png");
-INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ("UMBRA", "### **Band Name:** **ECLIPSE⁷**
+They stand for **self-expression, friendship, fierce femininity**, and proving that **you can be plastic and still be fantastic**.', 12, 'A1B4', 100, 'fdc42b2d941e8c6f7b38d974df3music', 'pop', 'https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/pink_voltage.png');
+INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ('UMBRA', '### **Band Name:** **ECLIPSE⁷**
 
 ### **Tagline:** *Shadow meets starlight.*
 
@@ -28,7 +28,7 @@ INSERT INTO products (productName, productDescription, stock, location, price, a
 
 ### **Backstory:**
 
-**ECLIPSE⁷** is a seven-member boy band formed under the futuristic entertainment label *AuroraSound*. The group debuted after being selected from a brutal survival show called *'Lightfall: Origins.'* Each member represents a celestial body or phase of the moon, and their story-driven concept explores the duality between **light and shadow**, **dreams and reality**, and **past and future**.
+**ECLIPSE⁷** is a seven-member boy band formed under the futuristic entertainment label *AuroraSound*. The group debuted after being selected from a brutal survival show called *''Lightfall: Origins.''* Each member represents a celestial body or phase of the moon, and their story-driven concept explores the duality between **light and shadow**, **dreams and reality**, and **past and future**.
 
 They exploded onto the scene with their debut album **UMBRA**, which fuses synth-heavy EDM with traditional Korean instrumentation, paired with emotionally complex lyrics about self-identity, love, and transformation.
 
@@ -48,8 +48,8 @@ They exploded onto the scene with their debut album **UMBRA**, which fuses synth
 
 ### **Musical Style:**
 
-A blend of **futuristic synth-pop**, **melodic trap**, and **emotive ballads**, paired with jaw-dropping dance breaks and cosmic-themed visuals. Think **EXO meets TXT with a Blade Runner edge**.", 14, "A1B5", 100, "fdc42b2d941e8c6f7b38d974df3music", "pop", "https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/umbra.png");
-INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ("Patch Notes", "### **Band Name:** **HeartDrive**
+A blend of **futuristic synth-pop**, **melodic trap**, and **emotive ballads**, paired with jaw-dropping dance breaks and cosmic-themed visuals. Think **EXO meets TXT with a Blade Runner edge**.', 14, 'A1B5', 100, 'fdc42b2d941e8c6f7b38d974df3music', 'pop', 'https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/umbra.png');
+INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ('Patch Notes', '### **Band Name:** **HeartDrive**
 
 ### **Tagline:** *Floppy Disks, Full Hearts.*
 
@@ -66,7 +66,7 @@ Their mega-hit debut album **Reboot My Heart** featured tracks like:
 * *No Signal (Still Love U)*
 * *Boyband.exe*
 
-They were everywhere: TRL, cereal boxes, your older sister's locker door.
+They were everywhere: TRL, cereal boxes, your older sister''s locker door.
 
 After their popularity waned by 2005, the members pursued solo careers (with varying degrees of success): acting gigs, reality TV meltdowns, and one surprisingly decent vegan cookbook.
 
@@ -74,9 +74,9 @@ After their popularity waned by 2005, the members pursued solo careers (with var
 
 ### **The Comeback:**
 
-In 2025, they've reunited as **HeartDrive 2.0**—now in their 40s and 50s—with dad energy, grown-up vocals, and emotionally raw lyrics about aging, fatherhood, and lost youth… with just a hint of old-school flirtation.
+In 2025, they''ve reunited as **HeartDrive 2.0**—now in their 40s and 50s—with dad energy, grown-up vocals, and emotionally raw lyrics about aging, fatherhood, and lost youth… with just a hint of old-school flirtation.
 
-Their comeback album **Patch Notes** is a synthy, melancholic pop record laced with acoustic moments and self-aware humor. They've become Gen X's emotional support band—and Gen Z's ironic obsession.
+Their comeback album **Patch Notes** is a synthy, melancholic pop record laced with acoustic moments and self-aware humor. They''ve become Gen X''s emotional support band—and Gen Z''s ironic obsession.
 
 ---
 
@@ -86,12 +86,12 @@ Their comeback album **Patch Notes** is a synthy, melancholic pop record laced w
 * **JayTee** The rapper/dancer now doing yoga and managing tech start-ups.
 * **Lance** The soft-spoken falsetto, now a dad of three and part-time barista poet.
 * **Romeo** The wild card; now sober, philosophical, and covered in meaningful tattoos.
-* **Nickey** The baby of the group, still clinging to youth with collagen and crop tops.", 20, "A1B6", 100, "fdc42b2d941e8c6f7b38d974df3music", "pop", "https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/patch_notes.png");
+* **Nickey** The baby of the group, still clinging to youth with collagen and crop tops.', 20, 'A1B6', 100, 'fdc42b2d941e8c6f7b38d974df3music', 'pop', 'https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/patch_notes.png');
 
 
 -- hard rock
 
-INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ("The Crimson Requiem", "### **Band Name:** **Ashes of Eden**
+INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ('The Crimson Requiem', '### **Band Name:** **Ashes of Eden**
 
 ### **Tagline:** *Where angels burn and shadows rise.*
 
@@ -131,8 +131,8 @@ Tracklist includes:
 * **Beautiful Wreckage**
 * **Cruciform**
 * **Ashes, Again**
-* **Thorns at My Baptism**", 2, "A1B7", 100, "fdc42b2d941e8c6f7b38d974df3music", "hard rock", "https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/crimson_requiem.png");
-INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ("Kiss the blade", "### 🎸 **Band Name:** **Lipstick Guillotine**
+* **Thorns at My Baptism**', 2, 'A1B7', 100, 'fdc42b2d941e8c6f7b38d974df3music', 'hard rock', 'https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/crimson_requiem.png');
+INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ('Kiss the blade', '### 🎸 **Band Name:** **Lipstick Guillotine**
 
 ### 🖋️ **Tagline:** *Kiss you. Kill you. Encore.*
 
@@ -142,7 +142,7 @@ INSERT INTO products (productName, productDescription, stock, location, price, a
 
 Formed in the neon underworld of the Sunset Strip in 1987, **Lipstick Guillotine** were the beautiful, broken-hearted devils your parents warned you about. Drenched in leather, hairspray, and just enough tragedy, they crashed onto the glam scene with vicious charm and arena-filling hooks.
 
-After a legendary tour in 1991 ended with a **stage fire, a public breakup**, and one mysterious disappearance (their original drummer, Spazzy Razzy, was last seen in a Denny's parking lot holding a Ouija board), the band faded into scandal and silence.
+After a legendary tour in 1991 ended with a **stage fire, a public breakup**, and one mysterious disappearance (their original drummer, Spazzy Razzy, was last seen in a Denny''s parking lot holding a Ouija board), the band faded into scandal and silence.
 
 But in 2025—fueled by nostalgia, therapy, and the sudden viral fame of their unreleased ballad *Bleed on Me, Angel*—the surviving members have returned to **reclaim the throne** of neon-stained heartbreak and razor-sharp riffs.
 
@@ -153,7 +153,7 @@ But in 2025—fueled by nostalgia, therapy, and the sudden viral fame of their u
 * **Axel Venom** Frontman. His voice is gravel dipped in honey and regret.
 * **Blitz Malone** Lead guitar. Hair tall enough to get radio interference.
 * **Vyxyn Riot** Bass. Femme fatale energy with platform boots and a bass that growls.
-* **Johnny Hexx** Drums. Back from the dead—literally. No one's asking questions.
+* **Johnny Hexx** Drums. Back from the dead—literally. No one''s asking questions.
 
 ---
 
@@ -169,8 +169,8 @@ But in 2025—fueled by nostalgia, therapy, and the sudden viral fame of their u
 6. **Cherrybomb Suicide**
 7. **No Roses for the Wicked**
 
-It's full of *shredding solos*, *power ballads*, and *lyrics like glam Shakespeare with a knife between its teeth*.", 6, "A1B8", 100, "fdc42b2d941e8c6f7b38d974df3music", "hard rock", "https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/kiss_the_blade.png");
-INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ("Putrid Cathedral", "### 🩸 **Band Name:** **Crypt Womb**
+It''s full of *shredding solos*, *power ballads*, and *lyrics like glam Shakespeare with a knife between its teeth*.', 6, 'A1B8', 100, 'fdc42b2d941e8c6f7b38d974df3music', 'hard rock', 'https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/kiss_the_blade.png');
+INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ('Putrid Cathedral', '### 🩸 **Band Name:** **Crypt Womb**
 
 ### ☠️ **Tagline:** *Born to rot. Raised to scream.*
 
@@ -187,7 +187,7 @@ Stylistically, they blend **classic death metal** with **doom-laced breakdowns**
 ### 🔥 **Current Lineup:**
 
 * **Vile Torvik** Vocals. Guttural growls, face always painted like dried blood.
-* **Grim Harrow** Lead guitar. Shreds like he's unearthing corpses.
+* **Grim Harrow** Lead guitar. Shreds like he''s unearthing corpses.
 * **Bane Seraphim** Bass. Tall, silent, ex-seminarian.
 * **Rotjaw** Drums. Animalistic and shirtless since 2014.
 * **Filth Eidolon** Rhythm guitar/synths. Handles horror atmospheres and samples.
@@ -209,14 +209,14 @@ Stylistically, they blend **classic death metal** with **doom-laced breakdowns**
 ---
 
 Would you like me to generate the album cover for **Putrid Cathedral** now? I’ll keep it grim, heavy, and on point.
-", 13, "A1C4", 100, "fdc42b2d941e8c6f7b38d974df3music", "hard rock", "https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/putrid_cathedral.png");
+', 13, 'A1C4', 100, 'fdc42b2d941e8c6f7b38d974df3music', 'hard rock', 'https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/putrid_cathedral.png');
 
 
 
 -- country
-INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ("Dry River Hymns", "## 🤠 **Artist Name:** **Wade Harlan**
+INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ('Dry River Hymns', '## 🤠 **Artist Name:** **Wade Harlan**
 
-### 🪶 **Tagline:** *Some roads don't lead back home.*
+### 🪶 **Tagline:** *Some roads don''t lead back home.*
 
 ---
 
@@ -238,14 +238,14 @@ Wade straddles the line between **classic outlaw country** and **modern American
 2. Dry River Hymns *(title track)*
 3. Bluebonnet Bloodline
 4. Backroad Benediction
-5. Crows Don't Pray
+5. Crows Don''t Pray
 6. Half a Bible, Half a Gun
-7. The Kind of Man I Ain't
+7. The Kind of Man I Ain''t
 
-Themes: **regret**, **faith lost and found**, **Southern folklore**, and the eternal tension between **running and returning**.", 23, "A1C4", 100, "fdc42b2d941e8c6f7b38d974df3music", "country", "https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/dry_river_hymns.png");
-INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ("Cracked Boots & Coffin Nails", "### 🎤 **Artist Name:** **Granny McGraw**
+Themes: **regret**, **faith lost and found**, **Southern folklore**, and the eternal tension between **running and returning**.', 23, 'A1C4', 100, 'fdc42b2d941e8c6f7b38d974df3music', 'country', 'https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/dry_river_hymns.png');
+INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ('Cracked Boots & Coffin Nails', '### 🎤 **Artist Name:** **Granny McGraw**
 
-### 🧨 **Tagline:** *Still kickin'. Still cussin'. Still chartin'.*
+### 🧨 **Tagline:** *Still kickin''. Still cussin''. Still chartin''.*
 
 ---
 
@@ -255,7 +255,7 @@ Born **Clara Jean McGraw** in 1941 in Appalachia, Granny McGraw started performi
 
 After decades off the grid—raising goats, canning her own moonshine, and living on a mountain with no internet—Granny McGraw reemerged on TikTok in 2024 after her grandson uploaded a video of her shredding on a banjo and growling out an old outlaw tune.
 
-Her voice? Like **barbed wire soaked in honey**. Her style? A mix of **coal country grit**, **tattoos**, and **velvet dusters**. Now she's 83, and somehow one of the hottest live acts in outlaw country.
+Her voice? Like **barbed wire soaked in honey**. Her style? A mix of **coal country grit**, **tattoos**, and **velvet dusters**. Now she''s 83, and somehow one of the hottest live acts in outlaw country.
 
 ---
 
@@ -263,14 +263,14 @@ Her voice? Like **barbed wire soaked in honey**. Her style? A mix of **coal coun
 
 🔥 *Tracklist highlights:*
 
-1. Ain't Dead Yet (But You're Gonna Be)
+1. Ain''t Dead Yet (But You''re Gonna Be)
 2. Whiskey Makes the Pain Behave
 3. Jesus Rode a Harley
-4. Casket's Full, Honey
+4. Casket''s Full, Honey
 5. Crows on the Clothesline
 6. Married a Devil, Shot His Brother
-7. Grandbaby's Got a Knife *(feat. Jelly Roll)*", 12, "A1C4", 100, "fdc42b2d941e8c6f7b38d974df3music", "country", "https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/cracked_boots_and_coffin_nails.png");
-INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ("Heartstrings & Highways", "### 🎤 **Artist Name:** **Daisy Rae**
+7. Grandbaby''s Got a Knife *(feat. Jelly Roll)*', 12, 'A1C4', 100, 'fdc42b2d941e8c6f7b38d974df3music', 'country', 'https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/cracked_boots_and_coffin_nails.png');
+INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ('Heartstrings & Highways', '### 🎤 **Artist Name:** **Daisy Rae**
 
 ### 🌼 **Tagline:** *Country roots, starlit dreams.*
 
@@ -295,10 +295,10 @@ Her style blends **classic country storytelling** with **shimmery pop choruses**
 3. If You Were Mine
 4. Friday Night, Front Porch
 5. Polaroids & Pickup Trucks
-6. The Way You Say Goodbye", 4, "A1C4", 100, "fdc42b2d941e8c6f7b38d974df3music", "country", "https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/heartstrings_and_highways.png");
+6. The Way You Say Goodbye', 4, 'A1C4', 100, 'fdc42b2d941e8c6f7b38d974df3music', 'country', 'https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/heartstrings_and_highways.png');
 
 -- hiphop
-INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ("Mutter M12", "### 🎤 **Artist Name:** **Big Reggie**
+INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ('Mutter M12', '### 🎤 **Artist Name:** **Big Reggie**
 
 ### 🏙 **Tagline:** *Brooklyn grit, golden flow.*
 
@@ -324,8 +324,8 @@ His style? **Laid-back but lethal** — slow, deliberate delivery with clever wo
 4. Hustler’s Lullaby
 5. Crown Heights Chronicles
 6. Game Don’t Change
-7. From the Corner to the Clouds", 23, "A1C4", 100, "fdc42b2d941e8c6f7b38d974df3music", "hiphop", "https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/skyline_scriptures.png");
-INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ("Estate of Mind", "### 🎤 **Artist Name:** **Lil Camden**
+7. From the Corner to the Clouds', 23, 'A1C4', 100, 'fdc42b2d941e8c6f7b38d974df3music', 'hiphop', 'https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/skyline_scriptures.png');
+INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ('Estate of Mind', '### 🎤 **Artist Name:** **Lil Camden**
 
 ### 🏙 **Tagline:** *North London stories, South London hustle.*
 
@@ -348,8 +348,8 @@ At 17, he dropped a freestyle on TikTok that went viral overnight, landing him m
 3. No Cap, No Gap
 4. North Meets South
 5. Pound Notes & Heartbreaks
-6. Link Up at Midnight", 12, "A1C4", 100, "fdc42b2d941e8c6f7b38d974df3music", "hiphop", "https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/estate_of_mind.png");
-INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ("Palm Trees & Street Dreams", "### 🎤 **Group Name:** **Sunset Syndicate**
+6. Link Up at Midnight', 12, 'A1C4', 100, 'fdc42b2d941e8c6f7b38d974df3music', 'hiphop', 'https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/estate_of_mind.png');
+INSERT INTO products (productName, productDescription, stock, location, price, apiKey, category, image_url) VALUES ('Palm Trees & Street Dreams', '### 🎤 **Group Name:** **Sunset Syndicate**
 
 ### 🌴 **Tagline:** *Cali nights, endless hustle.*
 
@@ -380,4 +380,4 @@ Each member has their own flavor:
 3. Sunset to Sunrise
 4. Westside Runnin’
 5. Lowrider Gospel
-6. Life in 16 Bars", 4, "A1C4", 100, "fdc42b2d941e8c6f7b38d974df3music", "hiphop", "https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/palm_trees_and_street_dreams.png");
+6. Life in 16 Bars', 4, 'A1C4', 100, 'fdc42b2d941e8c6f7b38d974df3music', 'hiphop', 'https://cdn.jsdelivr.net/gh/emilfolino/order_api@master/public/img/palm_trees_and_street_dreams.png');

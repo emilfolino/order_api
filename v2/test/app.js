@@ -18,11 +18,13 @@ let apiKey = "";
 
 describe('app', () => {
     describe('GET /', () => {
-        it('200 HAPPY PATH getting base', (done) => {
+        it('302 redirects the base path to the docs', (done) => {
             chai.request(server)
                 .get("/")
+                .redirects(0)
                 .end((err, res) => {
-                    res.should.have.status(200);
+                    res.should.have.status(302);
+                    res.should.have.header("location", "/v2");
 
                     done();
                 });

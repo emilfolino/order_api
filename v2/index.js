@@ -5,6 +5,7 @@ const router = express.Router();
 const authModel = require("./models/auth.js");
 
 const auth = require("./route/auth.js");
+const chat = require("./route/chat.js");
 const copier = require("./route/copier.js");
 const deliveries = require("./route/deliveries.js");
 const invoices = require("./route/invoices.js");
@@ -18,6 +19,7 @@ router.all('*', authModel.checkAPIKey);
 router.get('/', (req, res) => res.sendFile(path.join(__dirname + '/documentation.html')));
 
 router.use("/auth", auth);
+router.use("/chat", chat);
 router.use("/copier", copier);
 router.use("/deliveries", deliveries);
 router.use("/invoices", invoices);

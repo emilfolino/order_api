@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS chat_usage (
+    apiKey VARCHAR(32) NOT NULL,
+    day VARCHAR(10) NOT NULL,
+    requests INTEGER NOT NULL DEFAULT 0,
+    tokens INTEGER NOT NULL DEFAULT 0,
+    PRIMARY KEY (apiKey, day)
+);
